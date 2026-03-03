@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+
+# Spring Boot
+backend/target/
+backend/.mvn/
+backend/*.iml
+
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/

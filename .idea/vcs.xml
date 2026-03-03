@@ -3,6 +3,6 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/backend/taskmanager" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/front end/task-manager-ui" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/frontend/task-manager-ui" vcs="Git" />
   </component>
 </project>
